@@ -1,6 +1,16 @@
 Welcome to the terminalOS-simulator wiki!
+# home page
 
-# assets that i use 
+***
+## versions
+
+* latest version 0.0.4
+* Outdated version 0.0.3 and older
+
+***
+
+
+## assets that i use 
 * Asteroids made by ddabrahim
 ***
 
