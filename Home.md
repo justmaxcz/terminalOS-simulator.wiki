@@ -4,6 +4,7 @@ Welcome to the terminalOS-simulator wiki!
 ***
 ## versions
 
+* in progress version 0.0.5
 * latest version 0.0.4
 * Outdated version 0.0.3 and older
 
@@ -11,7 +12,7 @@ Welcome to the terminalOS-simulator wiki!
 
 
 ## assets that i use 
-* Asteroids made by ddabrahim
+* Asteroids made by ddabrahim https://gametemplates.itch.io/template-astro-01
 ***
 
 
