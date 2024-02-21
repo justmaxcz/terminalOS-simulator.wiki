@@ -4,8 +4,8 @@ Welcome to the terminalOS-simulator wiki!
 ***
 ## versions
 
-* in progress version 0.0.5
-* latest version 0.0.4
+* in progress version
+* latest version 0.0.4/0.0.5
 * Outdated version 0.0.3 and older
 
 ***
