@@ -1,7 +1,7 @@
 Welcome to the terminalOS-simulator help wiki!
  # commands for version 0.0.5
 
-* help (opens help menu)
+* shhelp (opens help menu)
 * exit (exit)
 * shmenu (shows menu)
 * goto-youtube (open youtube on web browser)
