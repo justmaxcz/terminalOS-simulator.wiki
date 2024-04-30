@@ -13,6 +13,7 @@ Welcome to the terminalOS-simulator help wiki!
 * bashO/zdi/mouse-hunt.bash (opens a mouse hunt game)
 * bashO/zdi/mouse-hunt.bash (opens a rece game)
 * dosdeck (opens dosdeck website)
+* asteroids (open asteroids)
 
 
 
